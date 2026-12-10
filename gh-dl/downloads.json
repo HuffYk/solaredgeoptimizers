@@ -3,7 +3,7 @@
   "owner": "HuffYk",
   "repo": "solaredgeoptimizers",
   "visibility": "public",
-  "generatedAt": "2026-12-09T15:57:58.081Z",
+  "generatedAt": "2026-12-10T17:44:58.833Z",
   "stats": {
     "total": 0,
     "day": 0,
@@ -12,16 +12,15 @@
   },
   "partial": {
     "day": false,
-    "week": true,
+    "week": false,
     "month": false
   },
   "snapshots": {
     "windowDays": 45,
     "count": 44,
-    "firstDate": "2026-10-26",
-    "lastDate": "2026-12-09",
+    "firstDate": "2026-10-27",
+    "lastDate": "2026-12-10",
     "series": {
-      "2026-10-26": 0,
       "2026-10-27": 0,
       "2026-10-28": 0,
       "2026-10-29": 0,
@@ -64,7 +63,8 @@
       "2026-12-06": 0,
       "2026-12-07": 0,
       "2026-12-08": 0,
-      "2026-12-09": 0
+      "2026-12-09": 0,
+      "2026-12-10": 0
     }
   },
   "profile": {
